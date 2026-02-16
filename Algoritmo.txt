@@ -1,0 +1,56 @@
+1. Inicio del proceso
+
+2. Solicitud de datos personales
+Pedir al usuario su nombre
+Pedir al usuario su edad actual
+Convertir la edad ingresada a número
+
+3. Validación de mayoría de edad (Decisión)
+¿La edad es menor a 18 años?
+	Si SÍ: El sistema debe detenerse (el seguro solo es para mayores de edad)
+	Si NO: Continuar al siguiente paso
+
+4. Cálculo de recargo por edad del asegurado (Decisión)
+¿En qué rango de edad está?
+	Si tiene entre 18 y 24 años: Aplicar recargo del 10% sobre el precio base
+	Si tiene entre 25 y 49 años: Aplicar recargo del 20% sobre el precio base
+	Si tiene 50 años o más: Aplicar recargo del 30% sobre el precio base
+Sumar este recargo al recargo total acumulado
+
+5. Verificación de estado civil (Decisión)
+Preguntar: "¿Está casado?"
+¿La respuesta es NO?
+	Si NO: Saltar al paso 7
+	Si SÍ: Continuar al paso 6
+
+6. Cálculo de recargo por cónyuge (Decisión Interna)
+Solicitar la edad del cónyuge
+Convertir la edad del cónyuge a número
+¿En qué rango de edad está el cónyuge?
+	Si tiene entre 18 y 24 años: Sumar recargo del 10%
+	Si tiene entre 25 y 49 años: Sumar recargo del 20%
+	Si tiene 50 años o más: Sumar recargo del 30%
+Sumar este recargo al recargo total acumulado
+
+7. Verificación de descendencia (Decisión)
+Preguntar: "¿Tiene hijos?"
+¿La respuesta es NO?
+	Si NO: Saltar al paso 9
+	Si SÍ: Continuar al paso 8
+
+8. Cálculo de recargo por hijos
+Preguntar la cantidad de hijos
+Convertir la cantidad de hijos a número
+Multiplicar la cantidad de hijos por el 20% del precio base
+Sumar este recargo al recargo total acumulado
+
+9. Cálculo Final
+Sumar: Precio Base + Recargo Asegurado + Recargo Cónyuge + Recargo Hijos
+Guardar el resultado como precio final
+
+10. Mostrar Resultados
+Desplegar el nombre del cliente
+Desplegar el total de recargos acumulados
+Desplegar el precio final de la cotización
+
+11. Fin del proceso

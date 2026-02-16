@@ -1,0 +1,17 @@
+¿Cuál es el problema?
+La empresa de seguros TK-U tiene un problema: están haciendo las cotizaciones de seguros a mano, lo cual es muy lento (solo logran hacer 50 al día). Esto les está causando atrasos y posiblemente están perdiendo clientes. Necesitan un programa que automatice este proceso.
+¿Qué tiene que hacer el programa?
+El programa debe calcular cuánto le costaría el seguro a una persona. Empieza con un precio base y luego le va sumando recargos dependiendo de varios factores:
+Los casos que cambian el valor de la cotización son:
+
+La edad del asegurado: Dependiendo de en qué rango de edad esté, se le cobra un porcentaje extra
+
+18-24 años → +10% del precio base
+25-49 años → +20% del precio base
+50+ años → +30% del precio base
+
+
+Si está casado y la edad de su pareja: Si tiene cónyuge, también se le aplica un recargo basado en la edad de su esposo/a (con los mismos rangos de arriba)
+Cuántos hijos tiene: Por cada hijo se cobra un 20% extra del precio base, sin importar la edad del hijo
+
+Nota importante: Solo se aceptan personas mayores de 18 años.
